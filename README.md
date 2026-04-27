@@ -1,8 +1,8 @@
 # Codex Session Manager
 
-Windows session manager for Codex rollouts.
+Codex Session 管理工具，适用于 Windows 环境。
 
-It helps you browse, organize, and clean up session files under `%USERPROFILE%\.codex\sessions` by grouping them by project folder.
+它会按项目文件夹对 `%USERPROFILE%\.codex\sessions` 下的 session 文件进行分组，方便浏览、整理和清理。
 
 ## 中文版
 
